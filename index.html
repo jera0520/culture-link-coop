@@ -439,6 +439,8 @@ nav:not(.solid) .nav-cta{color:#FBF9F5;border-color:rgba(251,249,245,.45)}
 .fk{margin-top:4px;font-size:15.5px;line-height:1.75;color:rgba(243,239,231,.88);text-wrap:balance}
 .fi .fa{font-size:14px;line-height:1.6;white-space:nowrap;color:#FBF9F5;border-bottom:1px solid rgba(243,239,231,.4);padding-bottom:2px;transition:border-color .28s}
 .fi .fa:hover{border-color:#FBF9F5}
+.fi .fest-signup{display:flex;flex-direction:column;gap:8px;align-items:flex-end;text-align:right}
+.fi .fest-signup .btn{justify-content:center;min-height:44px;padding:8px 16px;white-space:nowrap}
 .fi .soon{display:inline-flex;align-items:center;gap:7px;font-size:12px;font-weight:500;letter-spacing:.04em;white-space:nowrap;padding:4px 10px;border:1px solid rgba(243,239,231,.55);border-radius:999px;color:#F3EFE7}
 .fi .soon::before{content:"";width:6px;height:6px;border-radius:50%;background:#6CC07A;animation:soonPulse 2.4s ease-out infinite}
 @keyframes soonPulse{0%{box-shadow:0 0 0 0 rgba(108,192,122,.6)}70%,100%{box-shadow:0 0 0 9px rgba(108,192,122,0)}}
@@ -742,7 +744,10 @@ footer .lock .wm small{font-size:10.5px}
             <p class="fw" data-i18n="fest.c4.when">11월 28~29일 · 안동 북문시장 북문안</p>
             <p class="fk" data-i18n="fest.c4.keys">양념 직접 버무려 가져가기 · 시장 할머니가 간 봐 주기 · 타임당 10팀</p>
           </div>
-          <span class="soon" data-i18n="fest.c4.soon">예정</span>
+          <div class="fest-signup">
+            <span class="soon" data-i18n="fest.c4.deadline">11/25 신청 마감</span>
+            <a class="btn btn-light" href="https://app.gomawartalk.co.kr/mun_link/content/1067" data-i18n="fest.c4.apply">신청하기</a>
+          </div>
         </li>
       </ol>
     </div>
@@ -1280,7 +1285,8 @@ var I18N = {
     'fest.c4.name':'북문시장 할머니 김장학교',
     'fest.c4.when':'11월 28~29일 · 안동 북문시장 북문안',
     'fest.c4.keys':'양념 직접 버무려 가져가기 · 시장 할머니가 간 봐 주기 · 타임당 10팀',
-    'fest.c4.soon':'예정',
+    'fest.c4.deadline':'11/25 신청 마감',
+    'fest.c4.apply':'신청하기',
     'fest.link':'기사 ↗',
     'ask.label':'의뢰',
     'ask.heading':'축제·행사 의뢰',
@@ -1343,7 +1349,8 @@ var I18N = {
     'fest.c4.name':'Bukmun Market Grandmothers\' Kimjang School',
     'fest.c4.when':'November 28–29 · Bukmun Market, Andong',
     'fest.c4.keys':'Mix your own kimchi to take home · Market grandmothers taste and advise · 10 teams per session',
-    'fest.c4.soon':'Upcoming',
+    'fest.c4.deadline':'Apply by Nov 25',
+    'fest.c4.apply':'Apply now',
     'fest.link':'Article (KR) ↗',
     'ask.label':'Inquiry',
     'ask.heading':'Festival & event inquiries',
@@ -1406,7 +1413,8 @@ var I18N = {
     'fest.c4.name':'北門市場 おばあちゃんのキムジャン学校',
     'fest.c4.when':'11月28~29日 · 安東 北門市場',
     'fest.c4.keys':'自分で漬けて持ち帰り · 市場のおばあちゃんが味見 · 1回10組',
-    'fest.c4.soon':'予定',
+    'fest.c4.deadline':'申込締切：11月25日',
+    'fest.c4.apply':'申し込む',
     'fest.link':'記事（韓国語）↗',
     'ask.label':'ご依頼',
     'ask.heading':'祭り・イベントのご依頼',
@@ -1469,7 +1477,8 @@ var I18N = {
     'fest.c4.name':'Scuola di kimjang delle nonne al mercato di Bukmun',
     'fest.c4.when':'28–29 novembre · Mercato di Bukmun, Andong',
     'fest.c4.keys':'Prepari il tuo kimchi e lo porti a casa · Le nonne del mercato assaggiano · 10 gruppi per turno',
-    'fest.c4.soon':'In programma',
+    'fest.c4.deadline':'Iscrizioni fino al 25 nov',
+    'fest.c4.apply':'Iscriviti',
     'fest.link':'Articolo (KR) ↗',
     'ask.label':'Richieste',
     'ask.heading':'Richieste per festival ed eventi',
@@ -1532,7 +1541,8 @@ var I18N = {
     'fest.c4.name':'Kimjang-Schule der Großmütter am Bukmun-Markt',
     'fest.c4.when':'28.–29. November · Bukmun-Markt, Andong',
     'fest.c4.keys':'Eigenes Kimchi mischen und mitnehmen · Marktgroßmütter probieren mit · 10 Teams pro Runde',
-    'fest.c4.soon':'Geplant',
+    'fest.c4.deadline':'Anmeldung bis 25. Nov.',
+    'fest.c4.apply':'Jetzt anmelden',
     'fest.link':'Artikel (KR) ↗',
     'ask.label':'Anfrage',
     'ask.heading':'Anfragen für Feste & Events',
@@ -1595,7 +1605,8 @@ var I18N = {
     'fest.c4.name':'Szkoła kimjangu babć na targu Bukmun',
     'fest.c4.when':'28–29 listopada · targ Bukmun, Andong',
     'fest.c4.keys':'Własne kimchi do zabrania · Babcie z targu doradzają w smaku · 10 zespołów na turę',
-    'fest.c4.soon':'Planowany',
+    'fest.c4.deadline':'Zapisy do 25 listopada',
+    'fest.c4.apply':'Zapisz się',
     'fest.link':'Artykuł (KR) ↗',
     'ask.label':'Zapytanie',
     'ask.heading':'Zapytania o festiwale i wydarzenia',
